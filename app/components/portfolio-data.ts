@@ -61,23 +61,25 @@ export const skills = [
   ],
 ] as const;
 
+
 export const projects = [
   {
-    name: "Kalakaya",
-    label: "Curated Art Commerce",
-    stack: "Next.js · Stripe",
+    name: "Afsana Stores",
+    label: "E-commerce Platform",
+    stack: "Next.js · Docker · Nginx",
     description:
-      "High-performance marketplace for verified South Asian contemporary artists with NextAuth, ISR, and custom checkout flows.",
-    color: "indigo",
-    tags: ["Next.js", "PostgreSQL", "Tailwind"],
+      "E-commerce platform deployment and production management using Docker, PM2, and Nginx reverse proxy, with containerized application delivery and health monitoring.",
+    color: "emerald",
+    tags: ["Next.js", "Docker", "Nginx", "Devops"],
   },
-  {
-    name: "Zeneva Health",
-    label: "Healthcare Systems",
-    stack: "Full Stack System",
-    description:
-      "Patient appointment scheduling and clinical records management with role-based access, SMS alerts, and encrypted storage.",
-    color: "mint",
-    tags: ["React", "Node.js", "Role-Based Auth"],
-  },
+  // {
+  //   name: "EasyFiling",
+  //   label: "Business Formation & Document Management",
+  //   stack: "Svelte · Laravel · AWS · Stripe",
+  //   description:
+  //     "Digital business formation platform featuring multi-step registration, subscription packages, Stripe payments, company onboarding, and document management. Deployed applications using AWS EC2, ECR, and S3.",
+  //   color: "indigo",
+  //   tags: ["Svelte", "Laravel", "MySQL", "Stripe", "AWS"],
+  // },
 ] as const;
+
